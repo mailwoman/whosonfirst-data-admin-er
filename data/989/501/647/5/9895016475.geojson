@@ -9,6 +9,19 @@
     "geom:bbox":"38.62107,15.11251,38.62107,15.11251",
     "geom:latitude":15.11251,
     "geom:longitude":38.62107,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"601",
+    "gn:asciiname":"Adi Felesti",
+    "gn:country_code":"ER",
+    "gn:dem":1867,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13414009,
+    "gn:latitude":15.11251,
+    "gn:longitude":38.62107,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Adi Felesti",
+    "gn:timezone":"Africa/Asmara",
     "iso:country":"ER",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108758383 (Dbarwa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13414009: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13414009"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895016475,
-    "wof:lastmodified":1795735167,
+    "wof:lastmodified":1795932475,
     "wof:name":"Adi Felesti",
     "wof:parent_id":1108758383,
     "wof:placetype":"locality",

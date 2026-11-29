@@ -9,6 +9,19 @@
     "geom:bbox":"39.62071,15.26342,39.62071,15.26342",
     "geom:latitude":15.26342,
     "geom:longitude":39.62071,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"302",
+    "gn:asciiname":"Foro",
+    "gn:country_code":"ER",
+    "gn:dem":67,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":416445,
+    "gn:latitude":15.26342,
+    "gn:longitude":39.62071,
+    "gn:modification_date":"2021-03-10",
+    "gn:name":"Foro",
+    "gn:timezone":"Africa/Asmara",
     "iso:country":"ER",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108758351 (Foro), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 416445: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/416445"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895016471,
-    "wof:lastmodified":1795735167,
+    "wof:lastmodified":1795932475,
     "wof:name":"Foro",
     "wof:parent_id":1108758351,
     "wof:placetype":"locality",

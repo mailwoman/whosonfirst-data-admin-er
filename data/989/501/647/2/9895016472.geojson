@@ -9,6 +9,19 @@
     "geom:bbox":"42.70703,12.9557,42.70703,12.9557",
     "geom:latitude":12.9557,
     "geom:longitude":42.70703,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"104",
+    "gn:asciiname":"Margable",
+    "gn:country_code":"ER",
+    "gn:dem":1,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13413774,
+    "gn:latitude":12.9557,
+    "gn:longitude":42.70703,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Margable",
+    "gn:timezone":"Africa/Asmara",
     "iso:country":"ER",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108758369 (Asseb), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13413774: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13413774"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895016472,
-    "wof:lastmodified":1795735167,
+    "wof:lastmodified":1795932475,
     "wof:name":"Margable",
     "wof:parent_id":1108758369,
     "wof:placetype":"locality",
