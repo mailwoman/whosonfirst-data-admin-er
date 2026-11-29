@@ -9,6 +9,19 @@
     "geom:bbox":"37.95116,15.50331,37.95116,15.50331",
     "geom:latitude":15.50331,
     "geom:longitude":37.95116,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"503",
+    "gn:asciiname":"Engherne",
+    "gn:country_code":"ER",
+    "gn:dem":696,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13413968,
+    "gn:latitude":15.50331,
+    "gn:longitude":37.95116,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Engherne",
+    "gn:timezone":"Africa/Asmara",
     "iso:country":"ER",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108758313 (Akurdet), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13413968: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13413968"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895016473,
-    "wof:lastmodified":1795735167,
+    "wof:lastmodified":1795932475,
     "wof:name":"Engherne",
     "wof:parent_id":1108758313,
     "wof:placetype":"locality",

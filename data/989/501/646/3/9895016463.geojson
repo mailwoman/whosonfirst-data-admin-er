@@ -9,6 +9,19 @@
     "geom:bbox":"38.26028,15.47972,38.26028,15.47972",
     "geom:latitude":15.47972,
     "geom:longitude":38.26028,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"502",
+    "gn:asciiname":"Mensura",
+    "gn:country_code":"ER",
+    "gn:dem":741,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":330974,
+    "gn:latitude":15.47972,
+    "gn:longitude":38.26028,
+    "gn:modification_date":"2021-03-10",
+    "gn:name":"Mensura",
+    "gn:timezone":"Africa/Asmara",
     "iso:country":"ER",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108758331 (Mensura), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 330974: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/330974"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895016463,
-    "wof:lastmodified":1795735167,
+    "wof:lastmodified":1795932475,
     "wof:name":"Mensura",
     "wof:parent_id":1108758331,
     "wof:placetype":"locality",

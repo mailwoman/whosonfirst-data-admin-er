@@ -9,6 +9,19 @@
     "geom:bbox":"38.74398,15.82096,38.74398,15.82096",
     "geom:latitude":15.82096,
     "geom:longitude":38.74398,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"403",
+    "gn:asciiname":"Gheleb",
+    "gn:country_code":"ER",
+    "gn:dem":1766,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":336690,
+    "gn:latitude":15.82096,
+    "gn:longitude":38.74398,
+    "gn:modification_date":"2021-03-10",
+    "gn:name":"Gheleb",
+    "gn:timezone":"Africa/Asmara",
     "iso:country":"ER",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108758279 (Gheleb), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 336690: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/336690"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895016468,
-    "wof:lastmodified":1795735167,
+    "wof:lastmodified":1795932475,
     "wof:name":"Gheleb",
     "wof:parent_id":1108758279,
     "wof:placetype":"locality",
